@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-09T18:24:43Z",
+  "atualizado": "2026-12-09T22:51:58Z",
   "bloqueados": [
     {
       "inicio": "2026-12-07",
@@ -21,13 +21,6 @@
       "origem": "Airbnb",
       "resumo": "Airbnb (Not available)",
       "uid": "7f662ec65913-1fa2d30b1dd63a63093727a8d4f09d78@airbnb.com"
-    },
-    {
-      "inicio": "2026-12-19",
-      "fim": "2026-12-19",
-      "origem": "Airbnb",
-      "resumo": "Airbnb (Not available)",
-      "uid": "7f662ec65913-cef87b81784d1b9a961675a09da7cba2@airbnb.com"
     },
     {
       "inicio": "2026-12-21",
