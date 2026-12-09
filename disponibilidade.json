@@ -1,97 +1,166 @@
 {
-  "atualizado": "2026-12-09T07:16:26Z",
+  "atualizado": "2026-12-09T18:24:43Z",
   "bloqueados": [
     {
       "inicio": "2026-12-07",
-      "fim": "2026-12-07"
+      "fim": "2026-12-07",
+      "origem": "Airbnb",
+      "resumo": "Airbnb (Not available)",
+      "uid": "7f662ec65913-b90a0e1b6b84f3d973436d87e3c61bf9@airbnb.com"
     },
     {
-      "inicio": "2026-12-10",
-      "fim": "2026-12-10"
+      "inicio": "2026-12-09",
+      "fim": "2026-12-10",
+      "origem": "Airbnb",
+      "resumo": "Airbnb (Not available)",
+      "uid": "7f662ec65913-772ec56887c924a0c593d07bcd7c9d20@airbnb.com"
     },
     {
       "inicio": "2026-12-12",
-      "fim": "2026-12-13"
+      "fim": "2026-12-13",
+      "origem": "Airbnb",
+      "resumo": "Airbnb (Not available)",
+      "uid": "7f662ec65913-1fa2d30b1dd63a63093727a8d4f09d78@airbnb.com"
     },
     {
       "inicio": "2026-12-19",
-      "fim": "2026-12-19"
+      "fim": "2026-12-19",
+      "origem": "Airbnb",
+      "resumo": "Airbnb (Not available)",
+      "uid": "7f662ec65913-cef87b81784d1b9a961675a09da7cba2@airbnb.com"
     },
     {
       "inicio": "2026-12-21",
-      "fim": "2026-12-21"
+      "fim": "2026-12-21",
+      "origem": "Airbnb",
+      "resumo": "Airbnb (Not available)",
+      "uid": "7f662ec65913-cee6bc9e5aa64c5bf259e238f0a9805e@airbnb.com"
     },
     {
       "inicio": "2026-12-24",
-      "fim": "2026-12-24"
+      "fim": "2026-12-24",
+      "origem": "Airbnb",
+      "resumo": "Reserved",
+      "uid": "1418fb94e984-093977c9e3464f5e8cdc7678e2110eb2@airbnb.com"
     },
     {
       "inicio": "2026-12-28",
-      "fim": "2026-12-28"
+      "fim": "2026-12-28",
+      "origem": "Airbnb",
+      "resumo": "Reserved",
+      "uid": "1418fb94e984-3d2d484e02695763c8f19a3af403e919@airbnb.com"
     },
     {
       "inicio": "2026-12-31",
-      "fim": "2026-12-31"
+      "fim": "2026-12-31",
+      "origem": "Airbnb",
+      "resumo": "Reserved",
+      "uid": "1418fb94e984-7cee4ab6c878f2b08167582f242ed0bd@airbnb.com"
     },
     {
       "inicio": "2027-01-01",
-      "fim": "2027-01-02"
+      "fim": "2027-01-02",
+      "origem": "Airbnb",
+      "resumo": "Reserved",
+      "uid": "1418fb94e984-575d4c1e50757233bf2e3fea7bca915c@airbnb.com"
     },
     {
       "inicio": "2027-01-03",
-      "fim": "2027-01-05"
+      "fim": "2027-01-05",
+      "origem": "Airbnb",
+      "resumo": "Reserved",
+      "uid": "1418fb94e984-11615dfa260884915b0764ec8b4c67b2@airbnb.com"
     },
     {
       "inicio": "2027-01-07",
-      "fim": "2027-01-07"
+      "fim": "2027-01-07",
+      "origem": "Airbnb",
+      "resumo": "Airbnb (Not available)",
+      "uid": "7f662ec65913-05f341e96cc3e5b43eabdb0d47a2fd0e@airbnb.com"
     },
     {
       "inicio": "2027-01-09",
-      "fim": "2027-01-09"
+      "fim": "2027-01-09",
+      "origem": "Airbnb",
+      "resumo": "Reserved",
+      "uid": "1418fb94e984-c19e53b9ed92f20ff98336499abe5273@airbnb.com"
     },
     {
       "inicio": "2027-01-16",
-      "fim": "2027-01-16"
+      "fim": "2027-01-16",
+      "origem": "Airbnb",
+      "resumo": "Reserved",
+      "uid": "1418fb94e984-5953781e83991f4dafe31f3db69249d1@airbnb.com"
     },
     {
       "inicio": "2027-01-26",
-      "fim": "2027-01-26"
+      "fim": "2027-01-26",
+      "origem": "Airbnb",
+      "resumo": "Airbnb (Not available)",
+      "uid": "7f662ec65913-0f9b08602423b0b3cafce1116a96d750@airbnb.com"
     },
     {
       "inicio": "2027-01-29",
-      "fim": "2027-01-30"
+      "fim": "2027-01-30",
+      "origem": "Airbnb",
+      "resumo": "Airbnb (Not available)",
+      "uid": "7f662ec65913-f68f6ca2f13e2acd8de50f4756c69964@airbnb.com"
     },
     {
       "inicio": "2027-02-01",
-      "fim": "2027-02-01"
+      "fim": "2027-02-01",
+      "origem": "Airbnb",
+      "resumo": "Airbnb (Not available)",
+      "uid": "7f662ec65913-79daaa4e13a8ab32f87ba217bf3f365a@airbnb.com"
     },
     {
       "inicio": "2027-02-09",
-      "fim": "2027-02-10"
+      "fim": "2027-02-10",
+      "origem": "Airbnb",
+      "resumo": "Airbnb (Not available)",
+      "uid": "7f662ec65913-03ed0cb014872c8c5c9b2bdfcfb6dced@airbnb.com"
     },
     {
       "inicio": "2027-02-13",
-      "fim": "2027-02-13"
+      "fim": "2027-02-13",
+      "origem": "Airbnb",
+      "resumo": "Airbnb (Not available)",
+      "uid": "7f662ec65913-df7b4cb757921d9fb1dd752d497b9989@airbnb.com"
     },
     {
       "inicio": "2027-02-18",
-      "fim": "2027-02-20"
+      "fim": "2027-02-20",
+      "origem": "Airbnb",
+      "resumo": "Airbnb (Not available)",
+      "uid": "7f662ec65913-813f53aa8baaeb3dfb72e6b428764da2@airbnb.com"
     },
     {
       "inicio": "2027-03-06",
-      "fim": "2027-03-06"
+      "fim": "2027-03-06",
+      "origem": "Airbnb",
+      "resumo": "Airbnb (Not available)",
+      "uid": "7f662ec65913-3f8e5d0eb4f9af015c5d4a82736811b3@airbnb.com"
     },
     {
       "inicio": "2027-03-27",
-      "fim": "2027-03-27"
+      "fim": "2027-03-27",
+      "origem": "Airbnb",
+      "resumo": "Airbnb (Not available)",
+      "uid": "7f662ec65913-3ce99631ccd556ddee10c848dad11cc4@airbnb.com"
     },
     {
       "inicio": "2027-04-30",
-      "fim": "2027-05-02"
+      "fim": "2027-05-02",
+      "origem": "Airbnb",
+      "resumo": "Airbnb (Not available)",
+      "uid": "7f662ec65913-6a05e0c2784706aaf263634c18f34918@airbnb.com"
     },
     {
       "inicio": "2027-06-12",
-      "fim": "2027-06-12"
+      "fim": "2027-06-12",
+      "origem": "Airbnb",
+      "resumo": "Airbnb (Not available)",
+      "uid": "7f662ec65913-47f8bcc087eb81a28941925e4392ef54@airbnb.com"
     }
   ]
 }
