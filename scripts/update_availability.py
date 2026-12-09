@@ -20,14 +20,16 @@ def parse_date(value):
     return datetime.strptime(value.strip()[:8], '%Y%m%d').date()
 
 
-def parse_events(content):
-    """Retorna lista de {inicio, fim} com todos os períodos bloqueados"""
+def parse_events(content, source=''):
+    """Retorna lista de {inicio, fim, origem} com todos os períodos bloqueados"""
     content = unfold(content)
     events = []
     for block in re.finditer(r'BEGIN:VEVENT(.*?)END:VEVENT', content, re.DOTALL):
         b = block.group(1)
-        m_start = re.search(r'^DTSTART[^:]*:(.+)$', b, re.MULTILINE)
-        m_end   = re.search(r'^DTEND[^:]*:(.+)$',   b, re.MULTILINE)
+        m_start   = re.search(r'^DTSTART[^:]*:(.+)$',  b, re.MULTILINE)
+        m_end     = re.search(r'^DTEND[^:]*:(.+)$',    b, re.MULTILINE)
+        m_summary = re.search(r'^SUMMARY[^:]*:(.+)$',  b, re.MULTILINE)
+        m_uid     = re.search(r'^UID[^:]*:(.+)$',      b, re.MULTILINE)
         if not m_start or not m_end:
             continue
         try:
@@ -40,7 +42,16 @@ def parse_events(content):
         # O dia 18 fica livre para um novo hóspede → fim bloqueado = 17/06
         last = dtend - timedelta(days=1)
         if last >= dtstart:
-            events.append({'inicio': dtstart.isoformat(), 'fim': last.isoformat()})
+            event = {
+                'inicio': dtstart.isoformat(),
+                'fim':    last.isoformat(),
+                'origem': source,
+            }
+            if m_summary:
+                event['resumo'] = m_summary.group(1).strip()
+            if m_uid:
+                event['uid'] = m_uid.group(1).strip()
+            events.append(event)
     return events
 
 
@@ -63,7 +74,7 @@ def main():
             continue
         try:
             print(f'[{name}] Buscando calendário…')
-            events = parse_events(fetch(url))
+            events = parse_events(fetch(url), source=name)
             all_events.extend(events)
             print(f'[{name}] {len(events)} período(s) bloqueado(s).')
         except Exception as e:
